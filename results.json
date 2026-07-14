@@ -1,0 +1,10 @@
+{
+  "student_name": "Ava Malik",
+  "roll_number": "20240123",
+  "semester": "6th",
+  "department": "Computer Science",
+  "status": "Passed",
+  "cgpa": "3.82",
+  "verified_at": "2026-07-02",
+  "verification_url": "https://your-hosted-result-url.example/results"
+}

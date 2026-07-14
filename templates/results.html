@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Verification</title>
+    <link rel="stylesheet" href="{{ request.url_for('static', path='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Academic Result Verification</h1>
+        <div class="card">
+            <h2>Student Details</h2>
+            <p><strong>Name:</strong> {{ results.student_name }}</p>
+            <p><strong>Roll No:</strong> {{ results.roll_number }}</p>
+            <p><strong>Semester:</strong> {{ results.semester }}</p>
+            <p><strong>Department:</strong> {{ results.department }}</p>
+            <p><strong>Status:</strong> {{ results.status }}</p>
+            <p><strong>CGPA:</strong> {{ results.cgpa }}</p>
+            <p><strong>Verified At:</strong> {{ results.verified_at }}</p>
+        </div>
+        <div class="card qr-card">
+            <h2>Verification QR</h2>
+            <img src="{{ request.url_for('static', path=qr_image) }}" alt="Result QR Code" class="qr-image">
+            <p>Scan this QR code to verify the result.</p>
+        </div>
+    </div>
+</body>
+</html>
